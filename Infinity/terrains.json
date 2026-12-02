@@ -232,5 +232,13 @@
     "Length": 1.02,
     "Shape": 0,
     "IsBaseTransparent": true
+  },
+  {
+    "Id": "wdsterrain_ydri4id2",
+    "Name": "Infinity Building",
+    "Type": "Terrain",
+    "Width": 25.4,
+    "Length": 25.4,
+    "Shape": 0
   }
 ]
