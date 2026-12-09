@@ -13,5 +13,10 @@
     "Id": "options_1794377889746",
     "Name": "Camouflage 3",
     "Type": 3
+  },
+  {
+    "Id": "options_gp_impersonation_2",
+    "Name": "Impersonation 2",
+    "Type": 3
   }
 ]

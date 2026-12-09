@@ -1,5 +1,60 @@
 [
   {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb1826",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_1794377876392",
+    "UnitId": "units_cb1824",
+    "NewProfileId": "profiles_gp_s2_camo2"
+  },
+  {
+    "OptionId": "options_1794377889746",
+    "UnitId": "units_cb668",
+    "NewProfileId": "profiles_gp_s2_camo3"
+  },
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb1820",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_1794377876392",
+    "UnitId": "units_cb1827",
+    "NewProfileId": "profiles_gp_s2_camo2"
+  },
+  {
+    "OptionId": "options_1794377889746",
+    "UnitId": "units_cb135",
+    "NewProfileId": "profiles_gp_s2_camo3"
+  },
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb135",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_1794377889746",
+    "UnitId": "units_cb11502",
+    "NewProfileId": "profiles_gp_s2_camo3"
+  },
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb11344",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_1794375284374",
+    "UnitId": "units_cb11275",
+    "NewProfileId": "profiles_gp_s2_camo1"
+  },
+  {
+    "OptionId": "options_1794377876392",
+    "UnitId": "units_cb11570",
+    "NewProfileId": "profiles_gp_s2_camo2"
+  },
+  {
     "OptionId": "options_cb10380_u1",
     "ReferencedItemsToRemove": [
       {
@@ -34,5 +89,25 @@
       }
     ],
     "UnitId": "units_cb10380"
+  },
+  {
+    "OptionId": "options_1794377876392",
+    "UnitId": "units_cb10248",
+    "NewProfileId": "profiles_gp_s2_camo2"
+  },
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb10379",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb11071",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_1794377876392",
+    "UnitId": "units_cb10947",
+    "NewProfileId": "profiles_gp_s2_camo2"
   }
 ]

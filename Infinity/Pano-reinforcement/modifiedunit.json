@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb1645",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  },
+  {
+    "OptionId": "options_gp_impersonation_2",
+    "UnitId": "units_cb1643",
+    "NewProfileId": "profiles_gp_s2_imp2"
+  }
+]
