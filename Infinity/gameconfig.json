@@ -94,5 +94,6 @@
   "ShowCardinalPointsOnBases": true,
   "cm": true,
   "AllowUnitMutations": true,
-  "AllowSecretLists": true
+  "AllowSecretLists": true,
+  "HiddenButtons": [ "Lock Move" ]
 }
