@@ -90,10 +90,11 @@
   "BattleReportScreenshotTiming": "AtTokenFlip",
   "BattleReportScreenshotItemId": "token_1",
   "BattleReportScreenshotAtDeployment": true,
-  "CardsOnHand": true,
+  "CardStackDoubleClick": "DrawToHand",
   "ShowCardinalPointsOnBases": true,
   "cm": true,
   "AllowUnitMutations": true,
   "AllowSecretLists": true,
-  "HiddenButtons": [ "Lock Move" ]
+  "HiddenButtons": [ "Lock Move" ],
+  "AllowTerrainStacking": true
 }

@@ -1,0 +1,330 @@
+[
+  {
+    "MapName": "Infinity map 1",
+    "Items": [
+      {
+        "Id": "Xenogene",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 5.55,
+        "LongSide": 18.01,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Sniper Tower",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 4.8,
+        "LongSide": 6.59,
+        "Type": "Terrain",
+        "Elevation": 2.51
+      },
+      {
+        "Id": "Power Plant",
+        "Quadrant": 4,
+        "Rotation": 0,
+        "ShortSide": 13.71,
+        "LongSide": 4.66,
+        "Type": "Terrain",
+        "Elevation": 2.51
+      },
+      {
+        "Id": "Biosphere Alpha",
+        "Quadrant": 4,
+        "Rotation": 0,
+        "ShortSide": 13.55,
+        "LongSide": 3.7,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Biosphere Alpha",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 4.95,
+        "LongSide": 5.98,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Biosphere Alpha",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 5.49,
+        "LongSide": 8.36,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Max-Sec Vault",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 6.9,
+        "LongSide": 19.38,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Xeno Farm Access",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 16.76,
+        "LongSide": 13.34,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Stair",
+        "Quadrant": 4,
+        "Rotation": 90,
+        "ShortSide": 18.19,
+        "LongSide": 4.49,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Gangway",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 4.53,
+        "LongSide": 11.57,
+        "Type": "Terrain",
+        "Elevation": 2.51
+      },
+      {
+        "Id": "Xeno Research labs",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 20.74,
+        "LongSide": 5.07,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Xenogene_open",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 17.01,
+        "LongSide": 23.9,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Xenogene",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 16.95,
+        "LongSide": 23.93,
+        "Type": "Terrain",
+        "Elevation": 3.19
+      },
+      {
+        "Id": "Max-Sec Vault",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 7.19,
+        "LongSide": 9.07,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Biosphere Alpha",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 19.23,
+        "LongSide": 10.35,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Sniper Tower",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 15.99,
+        "LongSide": 22.19,
+        "Type": "Terrain",
+        "Elevation": 5.69
+      },
+      {
+        "Id": "Console - ON",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 13.22,
+        "LongSide": 8.8,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "CS TRIANGULAR CONSOLE",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 4.35,
+        "LongSide": 22.6,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Gangway",
+        "Quadrant": 1,
+        "Rotation": 89,
+        "ShortSide": 23.6,
+        "LongSide": 12.62,
+        "Type": "Terrain",
+        "Elevation": 2.51
+      },
+      {
+        "Id": "Stair",
+        "Quadrant": 4,
+        "Rotation": -90,
+        "ShortSide": 12.98,
+        "LongSide": 16.99,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Console - OFF",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": -25.21,
+        "LongSide": 17.06,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Darpan Holoads 05",
+        "Quadrant": 4,
+        "Rotation": -59,
+        "ShortSide": 17.44,
+        "LongSide": 22.69,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Darpan Holoads 04",
+        "Quadrant": 2,
+        "Rotation": 29,
+        "ShortSide": 2.31,
+        "LongSide": 14.66,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Darpan Holoads 03",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 22.2,
+        "LongSide": 22.94,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "BP3 - HOUSING AREA",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 5.24,
+        "LongSide": 17.67,
+        "Type": "Terrain",
+        "Elevation": 2.5
+      },
+      {
+        "Id": "BP5 - DECONTAMINATION ZONE",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 16.98,
+        "LongSide": 13.79,
+        "Type": "Terrain",
+        "Elevation": 2.54
+      },
+      {
+        "Id": "Darpan Holoads 01",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 18.82,
+        "LongSide": 6.78,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Darpan Holoads 02",
+        "Quadrant": 1,
+        "Rotation": -34,
+        "ShortSide": 10.67,
+        "LongSide": 13.74,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "BP2 - ROVER BAY",
+        "Quadrant": 3,
+        "Rotation": 0,
+        "ShortSide": 13.6,
+        "LongSide": 4.23,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "BP4 - XENO FARMS",
+        "Quadrant": 3,
+        "Rotation": 27,
+        "ShortSide": 12.4,
+        "LongSide": 10.52,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "BP1 - CHECKPOINT",
+        "Quadrant": 3,
+        "Rotation": -20,
+        "ShortSide": 23.87,
+        "LongSide": 16.11,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Test Facilities",
+        "Quadrant": 4,
+        "Rotation": 0,
+        "ShortSide": 4.61,
+        "LongSide": 9.83,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Xeno Farm Access",
+        "Quadrant": 4,
+        "Rotation": 0,
+        "ShortSide": 1.84,
+        "LongSide": 21.51,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Xeno Research labs",
+        "Quadrant": 1,
+        "Rotation": 0,
+        "ShortSide": 17.36,
+        "LongSide": 14.31,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Xenogene",
+        "Quadrant": 4,
+        "Rotation": 0,
+        "ShortSide": 17.55,
+        "LongSide": 13.8,
+        "Type": "Terrain"
+      },
+      {
+        "Id": "Sniper Tower",
+        "Quadrant": 2,
+        "Rotation": -90,
+        "ShortSide": 12.15,
+        "LongSide": 19.72,
+        "Type": "Terrain",
+        "Elevation": 2.51
+      },
+      {
+        "Id": "Power Plant",
+        "Quadrant": 4,
+        "Rotation": 0,
+        "ShortSide": 19.04,
+        "LongSide": 14.92,
+        "Type": "Terrain",
+        "Elevation": 2.5
+      },
+      {
+        "Id": "Max-Sec Vault",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 20.19,
+        "LongSide": 9.63,
+        "Type": "Terrain",
+        "Elevation": 2.51
+      },
+      {
+        "Id": "Biosphere Alpha",
+        "Quadrant": 2,
+        "Rotation": 0,
+        "ShortSide": 10.7,
+        "LongSide": 20.35,
+        "Type": "Terrain"
+      }
+    ]
+  }
+]
