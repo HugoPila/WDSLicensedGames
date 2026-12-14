@@ -80,7 +80,7 @@
     "PlayerColors": "Army"
   },
   "WoundCount": "Up",
-  "RandomTerrainGenerator": "Default",
+  "RandomTerrainGenerator": "Infinity",
   "MarkShowsTrails": true,
   "ChessClockDefaultMinutes": 60,
   "VisibilityBlockUnits": true,
