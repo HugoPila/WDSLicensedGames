@@ -1,6 +1,7 @@
 {
   "version": 41,
   "files": [
+    "maps.json",
     "bases.json",
     "cards.json",
     "cardstacks.json",
