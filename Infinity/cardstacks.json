@@ -90,10 +90,10 @@
     "OwnerPlayerId": "1",
     "PositionX": "-80",
     "PositionY": "50",
-    "Rotation": "0",
-    "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/FluBack.png",
-    "Width": "100",
-    "Length": "100"
+    "Rotation": "180",
+    "ImageURL": "https://raw.githubusercontent.com/HugoPila/WDSLicensedGames/main/Dropzone.png",
+    "Width": "90",
+    "Length": "120"
   },
   {
     "Id": "HandPosition_P2",
@@ -102,9 +102,9 @@
     "OwnerPlayerId": "2",
     "PositionX": "80",
     "PositionY": "-50",
-    "Rotation": "180",
-    "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/FluBack.png",
-    "Width": "100",
-    "Length": "100"
+    "Rotation": "0",
+    "ImageURL": "https://raw.githubusercontent.com/HugoPila/WDSLicensedGames/main/Dropzone.png",
+    "Width": "90",
+    "Length": "120"
   }
 ]
