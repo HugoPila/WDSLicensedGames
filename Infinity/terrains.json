@@ -232,5 +232,13 @@
     "Length": 1.02,
     "Shape": 0,
     "IsBaseTransparent": true
+  },
+  {
+    "Id": "wdsterrain_kjzoxwlf",
+    "Name": "Test Terrain",
+    "Type": "Terrain",
+    "Width": 10.16,
+    "Length": 10.16,
+    "Shape": 0
   }
 ]
