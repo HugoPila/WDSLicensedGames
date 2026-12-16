@@ -96,6 +96,7 @@
   "AllowUnitMutations": true,
   "AllowSecretLists": true,
   "AllowTerrainStacking": true,
+  "HiddenButtons": ["Lock Move"],
   "NumericShortcutDefaults": {
     "QuickReform": {
       "0": "None",
