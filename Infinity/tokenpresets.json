@@ -1,0 +1,14 @@
+[
+  { "TokenName": "Regular Order", "PositionX": "-67.5", "PositionZ": "77", "OwnerPlayerId": "1" },
+  { "TokenName": "Irregular Order", "PositionX": "-72.5", "PositionZ": "77", "OwnerPlayerId": "1" },
+  { "TokenName": "Impetuous", "PositionX": "-77.5", "PositionZ": "77", "OwnerPlayerId": "1" },
+  { "TokenName": "Lieutenant Order", "PositionX": "-82.5", "PositionZ": "77", "OwnerPlayerId": "1" },
+  { "TokenName": "Tactical Order", "PositionX": "-87.5", "PositionZ": "77", "OwnerPlayerId": "1" },
+  { "TokenName": "Command Token", "PositionX": "-92.5", "PositionZ": "77", "OwnerPlayerId": "1" },
+  { "TokenName": "Regular Order", "PositionX": "67.5", "PositionZ": "-77", "OwnerPlayerId": "2" },
+  { "TokenName": "Irregular Order", "PositionX": "72.5", "PositionZ": "-77", "OwnerPlayerId": "2" },
+  { "TokenName": "Impetuous", "PositionX": "77.5", "PositionZ": "-77", "OwnerPlayerId": "2" },
+  { "TokenName": "Lieutenant Order", "PositionX": "82.5", "PositionZ": "-77", "OwnerPlayerId": "2" },
+  { "TokenName": "Tactical Order", "PositionX": "87.5", "PositionZ": "-77", "OwnerPlayerId": "2" },
+  { "TokenName": "Command Token", "PositionX": "92.5", "PositionZ": "-77", "OwnerPlayerId": "2" }
+]
