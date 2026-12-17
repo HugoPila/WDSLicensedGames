@@ -19,6 +19,7 @@
   "FormationChangingRules": [],
   "MaxCloudSeparation": 2,
   "DefaultSoldierSelectionMode": true,
+  "DefaultBorderSize": 0,
   "DefaultCardConfig": {
     "Width": 50,
     "Length": 50,
@@ -30,7 +31,7 @@
     "BorderColor": "#000000"
   },
   "ResultCalculatorAlgorithm": 0,
-  "ListParsingAlgorithm": 0,
+  "ListParsingAlgorithm": "Warmachine",
   "PointCounting": "Disabled",
   "PointCountingStatusNames": [],
   "DefaultZenithLight": false,
@@ -84,5 +85,6 @@
   "VisibilityBlockTerrainBases": false,
   "VisibilityBlockTerrain3D": true,
   "HiddenButtons": ["Lock Move"],
-  "CustomTokens": true
+  "CustomTokens": true,
+  "DefaultBorderSize": 0.2
 }
