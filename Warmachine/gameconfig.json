@@ -82,5 +82,7 @@
   "VisibilityBlockUnits": true,
   "VisibilityBlockAllies": true,
   "VisibilityBlockTerrainBases": false,
-  "VisibilityBlockTerrain3D": true
+  "VisibilityBlockTerrain3D": true,
+  "HiddenButtons": ["Lock Move"],
+  "CustomTokens": true
 }
