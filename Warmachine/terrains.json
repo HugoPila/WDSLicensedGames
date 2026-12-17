@@ -6,7 +6,8 @@
     "Type": "Terrain",
     "Width": 10.16,
     "Length": 10.16,
-    "Shape": 1
+    "Shape": 1,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_1",
@@ -15,7 +16,8 @@
     "Type": "Terrain",
     "Width": 10.16,
     "Length": 10.16,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_2",
@@ -24,7 +26,8 @@
     "Type": "Terrain",
     "Width": 25.4,
     "Length": 15.24,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_3",
@@ -33,7 +36,8 @@
     "Type": "Terrain",
     "Width": 20.32,
     "Length": 15.24,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_4",
@@ -42,7 +46,8 @@
     "Type": "Terrain",
     "Width": 15.24,
     "Length": 15.24,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_5",
@@ -51,7 +56,8 @@
     "Type": "Terrain",
     "Width": 20.32,
     "Length": 15.24,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_6",
@@ -60,7 +66,8 @@
     "Type": "Terrain",
     "Width": 20.32,
     "Length": 20.32,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_7",
@@ -69,7 +76,8 @@
     "Type": "Terrain",
     "Width": 20.32,
     "Length": 2.54,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   },
   {
     "Id": "terrain_8",
@@ -78,6 +86,7 @@
     "Type": "Terrain",
     "Width": 25.4,
     "Length": 15.24,
-    "Shape": 0
+    "Shape": 0,
+    "IsTemplate": true
   }
 ]
