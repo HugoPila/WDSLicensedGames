@@ -1,6 +1,7 @@
 {
-  "version": 47,
+  "version": 48,
   "files": [
+    "tokenpresets.json",
     "options.json",
     "terrains.json",
     "tokens.json",
