@@ -96,6 +96,10 @@
   "AllowSecretLists": true,
   "AllowTerrainStacking": true,
   "HiddenButtons": ["Lock Move"],
+  "DefaultShortcuts": {
+    "Focus": "Tab",
+    "Flip": "F"
+  },
   "NumericShortcutDefaults": {
     "QuickReform": {
       "0": "None",
