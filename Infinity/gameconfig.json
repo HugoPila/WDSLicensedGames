@@ -90,7 +90,7 @@
   "BattleReportScreenshotItemId": "imgtoken_41d9d292-1435-4c94-aec8-16a3896346d0,imgtoken_0f3de184-130f-4c50-86b2-403efbb4d492,imgtoken_ff96da61-0aac-4013-a5b9-b4e345d0cada,imgtoken_20c411e4-3bcf-4ebe-aa80-67f9ee94fa0d,imgtoken_9af7a1f7-ea3b-4622-9463-49b9d51dfd22",
   "BattleReportScreenshotAtDeployment": true,
   "CardStackDoubleClick": "DrawToHand",
-  "ShowHalfBaseMarkers": true
+  "ShowHalfBaseMarkers": true,
   "cm": true,
   "AllowUnitMutations": true,
   "AllowSecretLists": true,
