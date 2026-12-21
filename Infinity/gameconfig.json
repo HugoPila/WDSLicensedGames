@@ -96,6 +96,7 @@
   "AllowSecretLists": true,
   "AllowTerrainStacking": true,
   "HiddenButtons": ["Lock Move"],
+  "WoundIcon": "https://raw.githubusercontent.com/HugoPila/WDSLicensedGames/main/Infinity/icons/Wounds.png",
   "DefaultShortcuts": {
     "Focus": "Tab",
     "Flip": "F"
