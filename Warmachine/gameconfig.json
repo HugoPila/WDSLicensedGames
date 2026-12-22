@@ -19,7 +19,6 @@
   "FormationChangingRules": [],
   "MaxCloudSeparation": 2,
   "DefaultSoldierSelectionMode": true,
-  "DefaultBorderSize": 0,
   "DefaultCardConfig": {
     "Width": 50,
     "Length": 50,
@@ -86,5 +85,6 @@
   "VisibilityBlockTerrain3D": true,
   "HiddenButtons": ["Lock Move"],
   "CustomTokens": true,
-  "DefaultBorderSize": 0.2
+  "DefaultBorderSize": 0.2,
+  "DefaultMoussePonter": true
 }
