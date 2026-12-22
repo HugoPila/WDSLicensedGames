@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "files": [
     "maps.json",
     "options.json",
@@ -15,6 +15,7 @@
     "bases.json",
     "equipment.json",
     "icons.json",
+    "radius.json",
     "Brineblood Marauders/options.json",
     "Brineblood Marauders/modifiedunit.json",
     "Brineblood Marauders/statlines.json",
