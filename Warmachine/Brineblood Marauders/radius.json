@@ -7,13 +7,6 @@
     "Color": "#0000FF"
   },
   {
-    "Id": "radius_1784600000002",
-    "Name": "Open Bar radius",
-    "Type": "Radius",
-    "Value": 12,
-    "Color": "#FFFF00"
-  },
-  {
     "Id": "radius_1784600000003",
     "Name": "Siren Song radius",
     "Type": "Radius",
